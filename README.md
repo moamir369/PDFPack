@@ -4,7 +4,7 @@
 
 PDFPack is a desktop tool (Python + Tkinter) for people who scan or photograph their documents page by page and need to combine them into a single, small PDF, for example for application portals and upload forms with a file size limit. You control the quality of **each page independently**, see the **exact final size** before exporting, and let **Auto Fit** bring the file **under 1 MB**.
 
-![Screenshot](docs/screenshot.png)
+![Screenshot](docs/pdfpack-main-window.png)
 
 ## Why PDFPack?
 
